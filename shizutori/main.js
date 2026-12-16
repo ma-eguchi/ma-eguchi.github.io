@@ -25,13 +25,12 @@ function selection(selector, change) {
     }
   })
 }
-selection('.choices', (button, index) => {
+selection('.choices', button => {
   const photo = button.querySelector('img')
-  find('.scene').classList.toggle('alt', index !== 0)
   find('#cover').src = photo.src
   find('#cover').alt = photo.alt
-  find('.count b').textContent = '0' + (index + 1)
-  find('.count i').style.setProperty('--left', (index * 100 / 3) + '%')
+  find('.credit a').textContent = button.dataset.credit
+  find('.credit a').href = 'https://unsplash.com/photos/' + button.dataset.slug
 })
 
 const slider = find('.comparison input')

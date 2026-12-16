@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>しずとり｜静かに撮れる、iPhoneの無音カメラ</title>
-  <meta name="description" content="子どもの寝顔も、静かなカフェの一皿も。シャッター音を鳴らさず、自然な色で日々を残すiPhoneカメラ。広告なし、買い切り500円で発売予定。">
+  <title>しずとり｜いつもの暮らしを撮る、iPhoneのカメラ</title>
+  <meta name="description" content="iPhoneのマナーモードにシャッター音が連動するカメラアプリ。5つのフィルターと手動撮影に対応。広告なし、買い切り500円で発売予定。">
   <link rel="icon" href="icon.svg">
   <link rel="stylesheet" href="style.css">
   <script defer src="main.js"></script>
@@ -12,15 +12,10 @@
 <body>
   <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg">
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
-    <symbol id="quiet" viewBox="0 0 24 24"><path d="M12 4 6 9H3v6h3l6 5zM16.5 10l5 5m0-5-5 5"/></symbol>
-
     <symbol id="menu" viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></symbol>
   </svg>
   <main>
     <section id="top" class="hero">
-      <div class="scene">
-        <img id="cover" alt="緑の毛布に顔をうずめて眠る子猫" src="images/cat.webp" fetchpriority="high">
-      </div>
       <header class="wrap">
         <a href="#top" class="logo"><img alt="" src="icon.svg">しずとり</a>
         <nav id="links" aria-label="メイン">
@@ -29,26 +24,31 @@
         <a class="priceLink" href="#price">価格を見る <svg><use href="#arrow"/></svg></a>
         <button class="menu" aria-expanded="false" aria-controls="links" aria-label="メニュー"><svg><use href="#menu"/></svg></button>
       </header>
-      <div class="wrap intro">
-        <p class="tag"><svg><use href="#quiet"/></svg>iPhoneの無音カメラ</p>
-        <h1>静かに撮れる。<br>自然にきれい。<br>ずっと買い切り。</h1>
-        <p class="copy">小さな寝息も、カフェの静けさもそのままに。<br>広告も、月額料金もないカメラです。</p>
-        <a class="cta" href="#filters">フィルターを試す <svg><use href="#arrow"/></svg></a>
-      </div>
-      <div class="wrap scenes">
-        <span class="count" aria-hidden="true"><b>01</b><i></i>03</span>
-        <div class="choices" role="group" aria-label="背景の写真">
-          <button aria-pressed="true" aria-label="子猫"><img src="images/cat.webp" alt="緑の毛布に顔をうずめて眠る子猫"></button>
-          <button aria-pressed="false" aria-label="カフェ"><img src="images/4-look.webp" alt="カフェで楽しむイチゴのケーキ"></button>
-          <button aria-pressed="false" aria-label="公園"><img src="images/2-look.webp" alt="公園で笑う黄色い上着の子ども"></button>
+      <div class="wrap lead">
+        <div class="intro">
+          <p class="tag">iPhoneのカメラアプリ</p>
+          <h1>猫の昼寝を、<br>そっと一枚。</h1>
+          <p class="copy">シャッター音はマナーモードに連動します。<br>広告のない、買い切りのiPhoneカメラです。</p>
+          <a class="cta" href="#filters">フィルターを試す <svg><use href="#arrow"/></svg></a>
         </div>
+        <figure class="scene">
+          <img id="cover" alt="カーテン越しの光が差し込む部屋で昼寝をする猫" src="images/cat.webp" fetchpriority="high">
+          <figcaption>
+            <span class="credit" aria-live="polite">Photo by <a href="https://unsplash.com/photos/ginger-cat-sleeping-on-bedroom-bed-NXFo-KHpcMU" rel="noopener" target="_blank">Haoli Chen</a></span>
+            <div class="choices" role="group" aria-label="写真を選ぶ">
+              <button aria-pressed="true" aria-label="午後の部屋" data-slug="ginger-cat-sleeping-on-bedroom-bed-NXFo-KHpcMU" data-credit="Haoli Chen"><img src="images/cat.webp" alt="カーテン越しの光が差し込む部屋で昼寝をする猫"></button>
+              <button aria-pressed="false" aria-label="白いシーツ" data-slug="tabby-cat-sleeping-on-white-bed-W9aEEvNijPg" data-credit="Ayhan Jibrael"><img src="images/nap.webp" alt="白い花のそばで横になる猫"></button>
+              <button aria-pressed="false" aria-label="寝顔" data-slug="a-cat-is-sleeping-peacefully-curled-up-n1XlwNSgUVw" data-credit="Francesco Ungaro"><img src="images/paws.webp" alt="前足をまるめて眠る猫の横顔"></button>
+            </div>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
     <section id="filters" class="split wrap">
       <div class="text">
-        <h2>好きな色を、<br>撮る前に。</h2>
-        <p>標準の色に加えて、シーンに合わせた5つのフィルター。写真を選んで、つまみを左右に動かすと色の違いがわかります。</p>
+        <h2>フィルターの色見本</h2>
+        <p>肌の赤みや、木々の緑はどう変わる？<br>写真を選んで、境目を左右に動かしてみてください。</p>
         <div class="samples" role="group" aria-label="フィルターの作例">
           <button aria-pressed="true" data-image="4"><img src="images/4-look.webp" alt="">食べ物</button>
           <button aria-pressed="false" data-image="0"><img src="images/0-look.webp" alt="">人物</button>
@@ -72,7 +72,7 @@
     <section id="camera">
       <div class="wrap split">
         <div class="text">
-          <h2>近づいても、<br>日が暮れても。</h2>
+          <h2>撮影画面と使い方</h2>
           <div class="modes" role="group" aria-label="撮影画面の切り替え">
             <button aria-pressed="true" data-mode="auto">オートと暗所補正<span>暗い場所では明るさを整え、保存時にざらつきを抑えます。対応機種では低照度ブーストも自動で働きます。</span></button>
             <button aria-pressed="false" data-mode="macro">自動接写とタップフォーカス<span>ピントを合わせたいところをタップ。対応する背面カメラでは、近づくとレンズが自動で切り替わります。</span></button>
@@ -87,23 +87,26 @@
       </div>
     </section>
     <section id="price">
-      <img src="icon.svg" alt="">
-      <h2>一度の購入で、全機能。</h2>
+      <h2>しずとりの価格</h2>
       <p class="amount"><strong>500</strong>円<span>（予定）</span></p>
-      <p>広告なし。月額料金も、追加課金もありません。</p>
-      <p class="status">App Storeでの販売準備中</p>
+      <p>一度の購入で、すべての撮影機能が使えます。</p>
+      <p class="status">App Storeでの発売準備中</p>
       <small>iOS 17以降のiPhoneに対応</small>
     </section>
+    <aside class="notice wrap">
+      <h2>撮影するときのお願い</h2>
+      <p><strong>盗撮目的での使用は禁止です。</strong><br>人を撮るときは、相手の同意を得てください。<br>撮影禁止の場所では使用しないでください。</p>
+    </aside>
     <section id="faq" class="wrap">
       <h2>よくある質問</h2>
       <div>
-        <details><summary>どの操作で無音になりますか？</summary><p>アプリの白い撮影ボタンで写真を保存するときに、シャッター音を鳴らしません。iPhoneの物理ボタンで撮るスクリーンショットの音は、アプリでは変更できません。</p></details>
+        <details><summary>シャッター音はどこで切り替えますか？</summary><p>撮影と「画面保存」の音は、iPhoneの消音モード（マナーモード）に連動します。音量や接続中の機器によっても聞こえ方が変わります。iPhoneの物理ボタンで撮るスクリーンショットの音は、アプリでは変更できません。</p></details>
         <details><summary>写真はどのくらいの画質ですか？</summary><p>カメラから届く映像の1コマをJPEGで保存します。画素数は機種やレンズ、倍率、縦横比によって変わります。細部を残したいときは、まず3:4・1倍での撮影をお試しください。</p></details>
         <details><summary>接写はどのiPhoneでも使えますか？</summary><p>接写にはオートフォーカス対応の超広角カメラが必要です。自動切り替えに対応している場合は、背面カメラのオート撮影で花の横に「自動」と表示されます。</p></details>
         <details><summary>写真はどこに保存されますか？</summary><p>画像はiPhoneの中で処理し、写真アプリに保存します。アカウント登録は不要です。撮影にはカメラへのアクセスと写真の追加許可を使います。</p></details>
       </div>
     </section>
   </main>
-  <footer><div class="wrap"><a class="logo" href="#top"><img src="icon.svg" alt="">しずとり</a><small>名称・価格は予定です。掲載写真にはAI生成のイメージを使用しています。</small><a href="#top" aria-label="ページの先頭へ"><svg><use href="#arrow"/></svg></a></div></footer>
+  <footer><div class="wrap"><a class="logo" href="#top"><img src="icon.svg" alt="">しずとり</a><small>名称・価格は予定です。冒頭の写真はイメージです。</small><a href="#top" aria-label="ページの先頭へ"><svg><use href="#arrow"/></svg></a></div></footer>
 </body>
 </html>
