@@ -50,7 +50,17 @@ selection('.samples', button => {
   slider.value = 48
   compare()
 })
+const zoom = find('.zoom')
+function showScreen(image, alt) {
+  find('#screen').src = 'images/' + image + '.webp?v=1.5'
+  find('#screen').alt = alt
+}
+function showZoom(button) {
+  showScreen(button.dataset.image, button.dataset.alt)
+}
+selection('.zoom', showZoom)
 selection('.modes', button => {
-  find('#screen').src = 'images/' + button.dataset.mode + '.webp'
-  find('#screen').alt = button.firstChild.textContent + 'の撮影画面'
+  zoom.hidden = button.dataset.mode !== 'ultrawide'
+  if (zoom.hidden) showScreen(button.dataset.mode, button.firstChild.textContent + 'の撮影画面')
+  else showZoom(zoom.querySelector('[aria-pressed="true"]'))
 })

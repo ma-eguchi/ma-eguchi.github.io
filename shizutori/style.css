@@ -68,8 +68,11 @@ figcaption{margin-top:15px;color:#56616b;text-align:center;font-size:12px;line-h
 #camera .split{padding-block:90px}
 #camera figure{grid-area:1/1}
 .phone{width:min(270px,84%);margin:auto;border-radius:16%/7.5%;overflow:hidden;box-shadow:0 26px 46px -20px #172e2850;border:6px solid #151817;outline:2px solid #8c9993;background:#000}
-.phone img{width:100%;aspect-ratio:405/880}
+.phone img{width:100%;aspect-ratio:404/880}
 #camera figcaption{margin-top:30px}
+.zoom:not([hidden]){display:flex;width:fit-content;margin:0 auto 14px;border:1px solid #b4c0c3;border-radius:24px}
+.zoom button{width:74px;height:44px;border-radius:24px;font-size:16px;font-weight:600;color:var(--sea)}
+.zoom button[aria-pressed=true]{background:var(--sea);color:white}
 .modes{margin-top:34px}
 .modes button,summary{display:block;width:100%;text-align:left;padding:21px 35px 21px 0;position:relative;font-size:18px;font-weight:600;border-top:1px solid var(--line);line-height:1.6}
 .modes button:after,summary:after{content:"+";position:absolute;right:4px;top:17px;color:var(--sea);font-size:24px;font-weight:400}
