@@ -91,6 +91,14 @@ figcaption{margin-top:15px;color:#56616b;text-align:center;font-size:12px;line-h
 .notice{border-bottom:1px solid var(--line)}
 .notice p{line-height:2.1;color:var(--body)}
 .notice strong{color:var(--ink)}
+#beta p+p{margin-top:18px}
+#beta-status{padding:16px 20px;background:var(--mist)}
+.beta-links{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:14px}
+.beta-links a,footer small a,.policy a{color:var(--sea);text-decoration:underline;text-underline-offset:4px}
+.policy{width:min(88%,680px);margin:52px auto 80px;line-height:2;color:var(--body)}
+.policy h1{font-size:clamp(22px,5vw,34px);letter-spacing:.02em;margin:36px 0 12px}
+.policy h2{font-size:21px;margin:32px 0 8px}
+.policy p+p{margin-top:12px}
 summary{list-style:none}
 summary::-webkit-details-marker{display:none}
 details:last-child{border-bottom:1px solid var(--line)}
@@ -98,7 +106,7 @@ details p{padding-bottom:24px;font-size:15px}
 footer{border-top:1px solid var(--line)}
 footer .wrap{padding:32px 0;gap:30px}
 footer small{font-size:12px}
-footer a:last-child{margin-left:auto;transform:rotate(-90deg);padding:10px}
+footer .wrap>a:last-child{margin-left:auto;transform:rotate(-90deg);padding:10px}
 @media(max-width:1080px){
   .wrap{width:90%}.split,#faq,.notice{padding-inline:0;gap:6%}
   .intro{padding-left:0}.samples{margin-right:4px;gap:11px}

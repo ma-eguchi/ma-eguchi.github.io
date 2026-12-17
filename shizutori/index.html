@@ -6,7 +6,7 @@
   <title>しずとり｜いつもの暮らしを撮る、iPhoneのカメラ</title>
   <meta name="description" content="シャッター音がマナーモードに連動するiPhoneカメラ。対応機種では0.5倍の超広角撮影ができます。5つのフィルターと手動撮影も。広告なし、買い切り500円で発売予定。">
   <link rel="icon" href="icon.svg">
-  <link rel="stylesheet" href="style.css?v=1.5">
+  <link rel="stylesheet" href="style.css?v=1.5.9">
   <script defer src="main.js?v=1.5"></script>
 </head>
 <body>
@@ -21,7 +21,7 @@
         <nav id="links" aria-label="メイン">
           <a href="#filters">フィルター</a><a href="#camera">撮影機能</a><a href="#faq">よくある質問</a>
         </nav>
-        <a class="priceLink" href="#price">価格を見る <svg><use href="#arrow"/></svg></a>
+        <a class="priceLink" href="#beta">先行テスト <svg><use href="#arrow"/></svg></a>
         <button class="menu" aria-expanded="false" aria-controls="links" aria-label="メニュー"><svg><use href="#menu"/></svg></button>
       </header>
       <div class="wrap lead">
@@ -93,6 +93,16 @@
         </figure>
       </div>
     </section>
+    <section id="beta" class="wrap notice" aria-labelledby="beta-title">
+      <h2 id="beta-title">先行テストのご案内</h2>
+      <div>
+        <p><strong>AppleのTestFlightで、先行テスターを30人募集する予定です。</strong></p>
+        <p>いつもの食卓や散歩道で、一枚撮ってみてください。色の好みや、ピントが合いにくかった場面などをTestFlightで教えていただけると助かります。</p>
+        <p>対象はiOS 17以降のiPhoneです。テストは無料で、終了後に自動で課金されることはありません。TestFlightでの名前は「しずとり - 日常のカメラ」、ホーム画面では開発名の「Luma」と表示されます。</p>
+        <p id="beta-status">現在は受付前です。準備ができ次第、ここに参加リンクを掲載します。</p>
+        <p class="beta-links"><a href="privacy.html">テスト中のデータの扱い</a><a href="#price">正式版の価格</a></p>
+      </div>
+    </section>
     <section id="price">
       <h2>しずとりの価格</h2>
       <p class="amount"><strong>500</strong>円<span>（予定）</span></p>
@@ -115,6 +125,6 @@
       </div>
     </section>
   </main>
-  <footer><div class="wrap"><a class="logo" href="#top"><img src="icon.svg" alt="">しずとり</a><small>名称・価格は予定です。冒頭の写真はイメージです。</small><a href="#top" aria-label="ページの先頭へ"><svg><use href="#arrow"/></svg></a></div></footer>
+  <footer><div class="wrap"><a class="logo" href="#top"><img src="icon.svg" alt="">しずとり</a><small>名称・価格は予定です。冒頭の写真はイメージです。<br><a href="privacy.html">プライバシーポリシー</a></small><a href="#top" aria-label="ページの先頭へ"><svg><use href="#arrow"/></svg></a></div></footer>
 </body>
 </html>
