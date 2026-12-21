@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>しずとり｜いつもの暮らしを撮る、iPhoneのカメラ</title>
-  <meta name="description" content="シャッター音がマナーモードに連動するiPhoneカメラ。家族から届いた写真にも、お気に入りのフィルターを同じ強さで。広告なし、日本のApp Storeで税込500円の買い切りで発売予定です。">
+  <meta name="description" content="シャッター音がマナーモードに連動する、広告のないiPhoneカメラ。家族の写真もいつもの色に。日本のApp Storeで発売予定。発売日から2週間は税込500円、その後は税込980円の買い切りです。">
   <link rel="icon" href="icon.svg">
-  <link rel="stylesheet" href="style.css?v=1.5.9">
+  <link rel="stylesheet" href="style.css?v=1.7-price">
   <script defer src="main.js?v=1.5"></script>
 </head>
 <body>
@@ -19,7 +19,7 @@
       <header class="wrap">
         <a href="#top" class="logo"><img alt="" src="icon.svg">しずとり</a>
         <nav id="links" aria-label="メイン">
-          <a href="#filters">フィルター</a><a href="#camera">撮影機能</a><a href="#faq">よくある質問</a>
+          <a href="#filters">フィルター</a><a href="#camera">撮影機能</a><a href="#price">価格</a><a href="#faq">よくある質問</a>
         </nav>
         <a class="priceLink" href="#beta">先行テスト <svg><use href="#arrow"/></svg></a>
         <button class="menu" aria-expanded="false" aria-controls="links" aria-label="メニュー"><svg><use href="#menu"/></svg></button>
@@ -30,6 +30,7 @@
           <h1>猫の昼寝を、<br>そっと一枚。</h1>
           <p class="copy">シャッター音はマナーモードに連動します。<br>広告のない、買い切りのiPhoneカメラです。</p>
           <a class="cta" href="#filters">フィルターを試す <svg><use href="#arrow"/></svg></a>
+          <a class="launch" href="#price">発売日から2週間は500円、その後は980円（税込）</a>
         </div>
         <figure class="scene">
           <img id="cover" alt="カーテン越しの光が差し込む部屋で昼寝をする猫" src="images/cat.webp" fetchpriority="high">
@@ -106,10 +107,13 @@
         <p class="beta-links"><a href="privacy.html">テスト中のデータの扱い</a><a href="#price">正式版の価格</a></p>
       </div>
     </section>
-    <section id="price">
-      <h2>しずとりの価格</h2>
-      <p class="amount"><strong>500</strong>円<span>（税込・予定）</span></p>
-      <p>撮影も写真の編集も、一度の購入で。<br>広告や定期課金はありません。</p>
+    <section id="price" aria-labelledby="price-title">
+      <h2 id="price-title">しずとりの価格</h2>
+      <dl class="prices">
+        <div><dt>発売記念<span>発売日から2週間</span></dt><dd><strong>500</strong>円<small>（税込）</small></dd></div>
+        <div><dt>通常価格<span>発売日を含めて15日目から</span></dt><dd><strong>980</strong>円<small>（税込）</small></dd></div>
+      </dl>
+      <p>撮影も写真の編集も、一度の購入で。<br>広告や定期課金のない買い切りです。</p>
       <p class="status">日本のApp Storeで発売準備中</p>
       <small>iOS 17以降のiPhoneに対応</small>
     </section>
@@ -124,6 +128,7 @@
         <p class="beta-links"><a href="mailto:egu777@gmail.com">egu777@gmail.com</a></p>
       </div>
       <div>
+        <details><summary>500円で購入したら、後で差額がかかりますか？</summary><p>差額はかかりません。日本のApp Storeでの発売日を1日目として、14日目までは税込500円です。15日目以降に初めて購入する方は税込980円です。どちらも買い切りです。</p></details>
         <details><summary>シャッター音はどこで切り替えますか？</summary><p>撮影と「画面保存」の音は、iPhoneの消音モード（マナーモード）に連動します。音量や接続中の機器によっても聞こえ方が変わります。iPhoneの物理ボタンで撮るスクリーンショットの音は、アプリでは変更できません。</p></details>
         <details><summary>0.5倍で撮るにはどうすればいいですか？</summary><p>背面カメラをオートにして「0.5×」をタップします。マニュアルで撮るときも、先にオートで「0.5×」を選んでから切り替えてください。前面カメラや超広角への切り替えに対応していない機種では、1倍から使えます。</p></details>
         <details><summary>写真はどのくらいの画質ですか？</summary><p>カメラから届く映像の1コマをJPEGで保存します。デジタルズームでは中央を切り取るため、拡大するほど画素数が少なくなります。細部を残したいときは、まず3:4・1倍での撮影をお試しください。</p></details>
